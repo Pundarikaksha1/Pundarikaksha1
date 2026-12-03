@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pundari Kaksha</title>
+  <desc id="desc">Forward Deployed Engineering, Full-Stack Development, and Applied AI</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101820"/>
+      <stop offset="1" stop-color="#142824"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#588E78" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#588E78" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#background)"/>
+    <ellipse cx="1040" cy="150" rx="300" ry="240" fill="url(#glow)"/>
+    <g fill="none" stroke="#91B7A5" opacity=".25">
+      <circle cx="1040" cy="150" r="144"/><circle cx="1040" cy="150" r="110"/><circle cx="1040" cy="150" r="76"/>
+      <ellipse cx="1040" cy="150" rx="144" ry="53" transform="rotate(-33 1040 150)"/>
+      <ellipse cx="1040" cy="150" rx="144" ry="53" transform="rotate(33 1040 150)"/>
+    </g>
+    <circle cx="1040" cy="150" r="5" fill="#C7DCB6"/>
+    <circle cx="1150" cy="150" r="4" fill="#C7DCB6"/>
+    <path d="M68 67h38M68 234h734" stroke="#98BEA6" stroke-opacity=".6"/>
+    <text x="65" y="151" fill="#F5F1E8" font-family="Georgia, serif" font-size="74">Pundari Kaksha</text>
+    <text x="69" y="201" fill="#D2E2D6" font-family="Arial, sans-serif" font-size="24" letter-spacing=".7">Forward Deployed Engineering · Full-Stack Development · Applied AI</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="21" fill="none" stroke="#6C9180" stroke-opacity=".65"/>
+</svg>

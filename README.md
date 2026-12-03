@@ -3,32 +3,53 @@
   <img width="100%" src="./assets/profile-banner.svg" alt="Pundari Kaksha — Forward Deployed Engineer, Full-Stack Developer, AI, ML and GenAI" />
   <br />
   <p><strong>Building software for real-world problems · Python · AI/ML · GenAI</strong></p>
-  <br /><br />
   <a href="https://www.linkedin.com/in/vetchangi-pundarikaksha-1267631b6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:pundarivetchangi@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-1E293B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Pundarikaksha1/My-portfolio"><img src="https://img.shields.io/badge/Portfolio-Explore-4F46E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio repository" /></a>
+  <br />
+  <a href="https://github.com/Pundarikaksha1/Aarogyadrishti"><img src="https://img.shields.io/badge/Aarogya%20Drishti-244C63?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Aarogya Drishti" /></a>
+  <a href="https://github.com/Pundarikaksha1/Manyam-sickle-care-AI"><img src="https://img.shields.io/badge/Manyam%20SickleCare%20AI-24574F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Manyam SickleCare AI" /></a>
+  <a href="#certificates"><img src="https://img.shields.io/badge/15%20Certificates-463969?style=flat-square" alt="15 Certificates" /></a>
 </div>
 
-<br />
-
-## 01 · About me
+## About me
 
 I'm **Pundari Kaksha**, a developer focused on **forward deployed engineering** and building practical full-stack products. I enjoy turning real user needs into clear workflows, working software, and thoughtful AI integrations. My **Human Genetics** background has also shaped my interest in healthcare technology.
 
 > **My approach:** Understand the problem → build the product → integrate the data → test with users → improve.
 
-## 02 · Technologies
+## Languages &amp; technologies
 
 <div align="center">
-  <h4>Languages &amp; web</h4>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css&amp;theme=dark&amp;perline=8" alt="Python, JavaScript, TypeScript, HTML and CSS" />
+  <h4>Programming &amp; scripting</h4>
+  <img src="https://img.shields.io/badge/Python-24547A?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-554800?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-235A91?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/R-245A8D?style=flat-square&amp;logo=r&amp;logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/Bash-315644?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
+  <h4>Web &amp; database languages</h4>
+  <img src="https://img.shields.io/badge/HTML5-A73723?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-284C89?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-335568?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
   <h4>Frontend &amp; backend</h4>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,fastapi&amp;theme=dark&amp;perline=8" alt="React, Vite, Tailwind CSS, Node.js, Express and FastAPI" />
+  <img src="https://img.shields.io/badge/React-164756?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-272B35?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vite-4D43A0?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-176075?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <br />
+  <img src="https://img.shields.io/badge/Node.js-325E3D?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-343B49?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/FastAPI-176452?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
   <h4>Data, deployment &amp; tools</h4>
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,git,github,vercel,vscode&amp;theme=dark&amp;perline=8" alt="PostgreSQL, Supabase, Git, GitHub, Vercel and VS Code" />
+  <img src="https://img.shields.io/badge/PostgreSQL-335568?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-235B46?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Git-9E3C2A?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-272B35?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+  <p><sub>R and Bash are part of my bioinformatics toolkit.</sub></p>
 </div>
 
-## 03 · AI, ML &amp; GenAI
+## AI, ML &amp; GenAI
 
 I’m interested in bringing intelligent features into useful products, with attention to evaluation, human review, and real-world limitations.
 
@@ -48,17 +69,19 @@ I’m interested in bringing intelligent features into useful products, with att
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&amp;theme=dark&amp;perline=8" alt="Learning PyTorch, TensorFlow and scikit-learn" />
 </div>
 
-## 04 · Featured project
+## Featured projects
 
 ### 🩺 [Aarogya Drishti](https://github.com/Pundarikaksha1/Aarogyadrishti)
 
 A multilingual **screening-to-care prototype** supporting registration, clinician review, referrals, and follow-up. Built with **React, TypeScript, Vite, Node.js, Supabase, and PostgreSQL**. The AI-assisted screening work is at a **research stage** and remains subject to clinician review.
 
-[View the repository →](https://github.com/Pundarikaksha1/Aarogyadrishti)
+### [Manyam SickleCare AI](https://github.com/Pundarikaksha1/Manyam-sickle-care-AI)
+
+A bilingual community screening and care coordination prototype built with **React and Vite**, with optional **Gemini** report drafting for synthetic records.
 
 <a name="certificates"></a>
 
-## 05 · Certificates
+## Certificates
 
 **Fynity Innovations LLP** · November 2026
 
@@ -108,7 +131,7 @@ A multilingual **screening-to-care prototype** supporting registration, clinicia
   </ul>
 </details>
 
-## 06 · Connect
+## Connect
 
 <div align="center">
   <p><strong>Have a real-world problem worth solving? Let's connect.</strong></p>

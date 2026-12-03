@@ -1,6 +1,6 @@
 <!-- Profile README · github.com/Pundarikaksha1 -->
 <div align="center">
-  <img width="100%" src="./assets/profile-banner.svg" alt="Pundari Kaksha — Forward Deployed Engineer, Full-Stack Developer, AI, ML and GenAI" />
+  <img width="100%" src="./assets/neon-metro-profile.webp" alt="Pundari Kaksha — Forward Deployed Engineer, Full-Stack Developer, AI, ML and GenAI" />
   <br />
   <p><strong>Building software for real-world problems · Python · AI/ML · GenAI</strong></p>
   <a href="https://www.linkedin.com/in/vetchangi-pundarikaksha-1267631b6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>

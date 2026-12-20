@@ -1,132 +1,156 @@
-# 👋 Hey, I'm Pundarikaksha!
+ <div align="center">
 
-\<h3 align="center">🚀 Forward Deployed Engineer | Full Stack Developer | AI Enthusiast\</h3>
+# ⚡ PUNDARIKAKSHA
 
-\<p align="center">   \<i>Building Intelligent Solutions with Code & AI\</i> \</p>
+### FULL STACK DEVELOPER · FORWARD DEPLOYED ENGINEER · AI ENTHUSIAST
 
-\<p align="center">   \<a href="[https://github.com/Pundarikaksha1](https://github.com/Pundarikaksha1)">     \<img src="[https://img.shields.io/badge/GitHub-Pundarikaksha1-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Pundarikaksha1-181717?style=for-the-badge\&logo=github)" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-Full%20Stack%20%26%20AI-2563EB?style=for-the-badge](https://img.shields.io/badge/Focus-Full%20Stack%20%26%20AI-2563EB?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Learning-Always-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Learning-Always-8B5CF6?style=for-the-badge)" /> \</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=I+Build+Digital+Experiences;I+Turn+Ideas+Into+Applications;Full+Stack+Development;Exploring+AI+%26+Intelligent+Systems" alt="Typing animation" />
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Pundarikaksha1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vetchangi-pundarikaksha-1267631b6/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pundarivetchangi@gmail.com)
 
-## 👨‍💻 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=Pundarikaksha1&style=flat-square&color=38BDF8)
 
-I'm **Pundarikaksha**, a developer and AI enthusiast from Andhra Pradesh, India.
-
-- 💻 Interested in Full Stack Development and Forward Deployed Engineering.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
-- 🧬 Background in Human Genetics and Bioinformatics.
-- 🔬 Interested in applying technology to real-world healthcare problems.
-- 🌱 Continuously learning and building practical projects.
-- 🎯 My goal is to build intelligent, useful and impactful applications.
-
-> ✨ Turning Ideas into Impact!
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## `01` — WHO AM I?
 
-### Programming Languages
+I'm Pundarikaksha, a developer passionate about building modern software applications, solving real-world problems, and exploring intelligent technologies.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)" /> \</p>
+- 💻 Focus: Full Stack Development
+- 🌐 Interest: Modern Web Applications and 3D Experiences
+- 🤖 Exploring: Artificial Intelligence, Machine Learning and Generative AI
+- 🧬 Background: Human Genetics and Bioinformatics
+- 🎯 Goal: Build impactful, scalable and user-focused products
+- 📍 Andhra Pradesh, India
 
-### Frontend Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind)" /> \</p>
-
-### Backend & Database
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,flask,mysql,postgres,mongodb,supabase](https://skillicons.dev/icons?i=nodejs,express,python,flask,mysql,postgres,mongodb,supabase)" /> \</p>
-
-### AI / ML & Bioinformatics
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,python](https://skillicons.dev/icons?i=tensorflow,pytorch,python)" /> \</p>
-
-- Machine Learning
-- Deep Learning
-- Generative AI
-- NGS Data Analysis
-- Whole Exome Sequencing
-- Variant Annotation and Interpretation
-- Galaxy, BWA, GATK and SAMtools
-
-### Tools & Platforms
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman](https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman)" /> \</p>
+> I believe great software is not just about writing code. It's about understanding problems and building solutions that matter.
 
 ---
 
-## 🚀 Featured Projects
+## `02` — TECH ARSENAL
+
+### Frontend Engineering
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,bootstrap,sass,redux,materialui,threejs" />
+</p>
+
+### Backend Engineering
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,flask,django,fastapi,java,spring,dotnet" />
+</p>
+
+### Database & Data Management
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,firebase,supabase,prisma" />
+</p>
+
+### Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,nginx,vercel,netlify,githubactions" />
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,pycharm,idea,postman,figma,npm,pnpm,webpack" />
+</p>
+
+### AI, ML & Computer Vision
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" />
+</p>
+
+### Creative Development
+
+- GSAP
+- Framer Motion
+- Interactive 3D Web Development
+- Responsive UI Engineering
+- Animation and Motion Design
+---
+## `03` — FEATURED PROJECTS
 
 ### 🏥 AAROGYA DRISHTI
 
-**Healthcare AI for a Healthy Tomorrow**
+Healthcare-focused AI project exploring technology-driven healthcare solutions.
 
-An AI-focused healthcare project exploring intelligent solutions for healthcare applications.
+[![Explore](https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Pundarikaksha1/Aarogyadrishti)
 
-[🔗 View Repository](https://github.com/Pundarikaksha1/Aarogyadrishti)
+### 🩸 MANYAM SICKLE CARE AI
 
-### 🩸 Manyam Sickle Care AI
+AI-based healthcare project focused on sickle cell identification and care workflows.
 
-**AI-Based Sickle Cell Detection**
+[![Explore](https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Pundarikaksha1/Manyam-Sickle-Care-AI)
 
-A healthcare-focused AI project exploring image-based sickle cell detection and classification.
+### 🧠 MENTAL HEALTH PREDICTION
 
-[🔗 View Repository](https://github.com/Pundarikaksha1/Manyam-Sickle-Care-AI)
+Machine learning project exploring mental health prediction.
 
-### 🧠 Mental Health Prediction
-
-**AI for Mental Wellness**
-
-A machine-learning project focused on exploring mental health prediction using data-driven approaches.
-
-[🔗 View Repository](https://github.com/Pundarikaksha1/Mental-Health-Prediction)
-
-### 🌿 Vana Sampada
-
-**Tribal Products Marketplace**
-
-A concept focused on connecting tribal products, natural resources and local producers with customers.
+[![Explore](https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Pundarikaksha1/Mental-Health-Prediction)
 
 ---
 
-## 📊 GitHub Statistics
+## `04` — GITHUB ANALYTICS
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Pundarikaksha1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Pundarikaksha1\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Pundarikaksha1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Pundarikaksha1\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Pundarikaksha1&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Pundarikaksha1\&theme=tokyonight\&hide_border=true)" /> \</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pundarikaksha1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pundarikaksha1&layout=compact&theme=tokyonight&hide_border=true" />
 
-## 🏆 GitHub Achievements
+<br/>
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Pundarikaksha1&theme=algolia&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Pundarikaksha1\&theme=algolia\&no-frame=true\&row=1\&column=6)" /> \</p>
+<img width="70%" src="https://streak-stats.demolab.com?user=Pundarikaksha1&theme=tokyonight&hide_border=true" />
 
----
-
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Pundarikaksha1&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Pundarikaksha1\&theme=tokyo-night\&hide_border=true)" /> \</p>
+</div>
 
 ---
 
-## 🎓 Learning & Certifications
+## `05` — CONTRIBUTION ACTIVITY
 
-- Bioinformatics and Computational Biology
-- Artificial Intelligence and Machine Learning
-- Full Stack Web Development
-- Generative AI and LLM Applications
-- Programming and Software Development
+<div align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pundarikaksha1&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
-## 🤝 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/Pundarikaksha1](https://github.com/Pundarikaksha1)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+</div>
 
 ---
 
-\<h3 align="center">💡 Dream • Code • Innovate\</h3>
+## `06` — CONNECT WITH ME
 
-\<p align="center">   \<i>Let's build something amazing together! 🚀\</i> \</p>
+<div align="center">
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Pundarikaksha1&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Pundarikaksha1\&label=Profile%20Views\&color=blueviolet\&style=flat)" /> \</p>
+<a href="https://github.com/Pundarikaksha1">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Code-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/vetchangi-pundarikaksha-1267631b6/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:pundarivetchangi@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ THINK. BUILD. INNOVATE. DEPLOY.
+
+**Turning curiosity into code and ideas into impact.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=120&section=footer" width="100%" />
+
+</div>
